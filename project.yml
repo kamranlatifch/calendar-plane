@@ -1,0 +1,33 @@
+name: CalendarPlane
+options:
+  bundleIdPrefix: com.calendarplane
+settings:
+  base:
+    MARKETING_VERSION: 1.0.0
+    CURRENT_PROJECT_VERSION: 1
+targets:
+  CalendarPlane:
+    type: application
+    platform: macOS
+    deploymentTarget: "13.0"
+    sources:
+      - CalendarPlane
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.calendarplane.app
+        INFOPLIST_FILE: CalendarPlane/Info.plist
+        SWIFT_VERSION: 5.9
+    scheme:
+      testTargets:
+        - CalendarPlaneTests
+  CalendarPlaneTests:
+    type: bundle.unit-test
+    platform: macOS
+    deploymentTarget: "13.0"
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+    sources:
+      - CalendarPlaneTests
+    dependencies:
+      - target: CalendarPlane

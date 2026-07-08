@@ -1,0 +1,497 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		167B4363CADF4DA7C543F4EF /* GoogleCalendarService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 269B142EC2368897F8678A6F /* GoogleCalendarService.swift */; };
+		29D5A9B7A0627746E81884E6 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA8916E382CF22E6A5876977 /* NotificationService.swift */; };
+		2D97C148A59A6355D7D986C3 /* CalendarEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8E3360345D81270337E3468 /* CalendarEvent.swift */; };
+		33C460F0E0769075088E82BF /* CalendarPlaneApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 109B4D59F3FC5E79499F723A /* CalendarPlaneApp.swift */; };
+		39ECDB1E15D9A208899B5653 /* EventFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92D124176BBD91C57B6CD264 /* EventFormatter.swift */; };
+		5536FA846988BF1E5240796E /* PlaneOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2148A0102692425018C76E93 /* PlaneOverlayView.swift */; };
+		69E018FCF221A0D85CC479BB /* ReminderScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92BA237213B5BC9859136BB6 /* ReminderScheduler.swift */; };
+		734EAB4BFBE5322133828728 /* ReminderRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0AF8A8035E69CB6AEBAD21 /* ReminderRecord.swift */; };
+		83E4EBB3C59EEA149F000010 /* ReminderSchedulerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBE95289DDE6EB348DBECFC7 /* ReminderSchedulerTests.swift */; };
+		876C197732C390A8A2FA0829 /* EventFormatterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 831326D6670833863B4A82A3 /* EventFormatterTests.swift */; };
+		8ACEDC7B40A7AA1D713B46A8 /* ReminderCalculatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3CE22BBAE6CBF5ADB75C28E /* ReminderCalculatorTests.swift */; };
+		B3F2CECAE061DC56A42C8D8E /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B44BF6BF70F5BEA6E73D9B /* KeychainService.swift */; };
+		B94F04C7CC8D0984D682FA8A /* ReminderCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD9DF3A81D81571C9CF89C7B /* ReminderCalculator.swift */; };
+		B9D2E0E7C85A98B6FC3CC590 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89CB7C6C5A74EAC7319D06E6 /* AppState.swift */; };
+		BBF705FCFDE99EF4702B84D3 /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B772AE3BE1BB7E962395337 /* MenuBarView.swift */; };
+		C9AAA073684C5E0B248A86CF /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDEE67C0B76D426F4E34B6D8 /* Config.swift */; };
+		CCB6252E49C55E297B7FCEB0 /* AuthManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB55B4E25C2B90593CC4504A /* AuthManager.swift */; };
+		CD0CBEBBC1AE0C45D930B669 /* SyncCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF8E396D595B228E51F495BD /* SyncCoordinator.swift */; };
+		D5A33470B68FF0B06939CFD3 /* OverlayWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 945EF0649EE10F45975DFB34 /* OverlayWindowController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AB2F139FF9B954B48E346955 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5597076E92FF747A654BDC27 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8B9B45DC7E96ACD9DE127BDE;
+			remoteInfo = CalendarPlane;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0B772AE3BE1BB7E962395337 /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
+		109B4D59F3FC5E79499F723A /* CalendarPlaneApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarPlaneApp.swift; sourceTree = "<group>"; };
+		2148A0102692425018C76E93 /* PlaneOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaneOverlayView.swift; sourceTree = "<group>"; };
+		269B142EC2368897F8678A6F /* GoogleCalendarService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoogleCalendarService.swift; sourceTree = "<group>"; };
+		5985DBEEE71C2A3EC7BF9006 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		831326D6670833863B4A82A3 /* EventFormatterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventFormatterTests.swift; sourceTree = "<group>"; };
+		89CB7C6C5A74EAC7319D06E6 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		92BA237213B5BC9859136BB6 /* ReminderScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderScheduler.swift; sourceTree = "<group>"; };
+		92D124176BBD91C57B6CD264 /* EventFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventFormatter.swift; sourceTree = "<group>"; };
+		945EF0649EE10F45975DFB34 /* OverlayWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayWindowController.swift; sourceTree = "<group>"; };
+		9CAA8C8BB0FBDF35AB447F04 /* CalendarPlane.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CalendarPlane.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1B44BF6BF70F5BEA6E73D9B /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
+		AA8916E382CF22E6A5876977 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		AD9DF3A81D81571C9CF89C7B /* ReminderCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderCalculator.swift; sourceTree = "<group>"; };
+		B8E3360345D81270337E3468 /* CalendarEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarEvent.swift; sourceTree = "<group>"; };
+		CA0AF8A8035E69CB6AEBAD21 /* ReminderRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderRecord.swift; sourceTree = "<group>"; };
+		CBE95289DDE6EB348DBECFC7 /* ReminderSchedulerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderSchedulerTests.swift; sourceTree = "<group>"; };
+		E93053AE7447D09C459224D2 /* CalendarPlaneTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CalendarPlaneTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		EB55B4E25C2B90593CC4504A /* AuthManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthManager.swift; sourceTree = "<group>"; };
+		EDEE67C0B76D426F4E34B6D8 /* Config.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Config.swift; sourceTree = "<group>"; };
+		EF8E396D595B228E51F495BD /* SyncCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncCoordinator.swift; sourceTree = "<group>"; };
+		F3CE22BBAE6CBF5ADB75C28E /* ReminderCalculatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderCalculatorTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		176E5F2740EBB77BC14A9654 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				EB55B4E25C2B90593CC4504A /* AuthManager.swift */,
+				269B142EC2368897F8678A6F /* GoogleCalendarService.swift */,
+				A1B44BF6BF70F5BEA6E73D9B /* KeychainService.swift */,
+				AA8916E382CF22E6A5876977 /* NotificationService.swift */,
+				92BA237213B5BC9859136BB6 /* ReminderScheduler.swift */,
+				EF8E396D595B228E51F495BD /* SyncCoordinator.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		2203AC4F63F8F01DF75EF11F /* CalendarPlaneTests */ = {
+			isa = PBXGroup;
+			children = (
+				831326D6670833863B4A82A3 /* EventFormatterTests.swift */,
+				F3CE22BBAE6CBF5ADB75C28E /* ReminderCalculatorTests.swift */,
+				CBE95289DDE6EB348DBECFC7 /* ReminderSchedulerTests.swift */,
+			);
+			path = CalendarPlaneTests;
+			sourceTree = "<group>";
+		};
+		29A712F9FA9A6331B5E73EF6 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				0B772AE3BE1BB7E962395337 /* MenuBarView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		4F3B6A9AB829C96D5756480B /* Overlay */ = {
+			isa = PBXGroup;
+			children = (
+				945EF0649EE10F45975DFB34 /* OverlayWindowController.swift */,
+				2148A0102692425018C76E93 /* PlaneOverlayView.swift */,
+			);
+			path = Overlay;
+			sourceTree = "<group>";
+		};
+		67053B469B8F78F82782F150 = {
+			isa = PBXGroup;
+			children = (
+				880447FAF3F9C6E089B9DEF8 /* CalendarPlane */,
+				2203AC4F63F8F01DF75EF11F /* CalendarPlaneTests */,
+				6DF98CDDCF1CBC2B08ADCBD3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6DF98CDDCF1CBC2B08ADCBD3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9CAA8C8BB0FBDF35AB447F04 /* CalendarPlane.app */,
+				E93053AE7447D09C459224D2 /* CalendarPlaneTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		79906AD5DC85039733EBF7DB /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				92D124176BBD91C57B6CD264 /* EventFormatter.swift */,
+				AD9DF3A81D81571C9CF89C7B /* ReminderCalculator.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		880447FAF3F9C6E089B9DEF8 /* CalendarPlane */ = {
+			isa = PBXGroup;
+			children = (
+				89CB7C6C5A74EAC7319D06E6 /* AppState.swift */,
+				109B4D59F3FC5E79499F723A /* CalendarPlaneApp.swift */,
+				EDEE67C0B76D426F4E34B6D8 /* Config.swift */,
+				5985DBEEE71C2A3EC7BF9006 /* Info.plist */,
+				E2AA1A9E39E90E3CA8CB30DE /* Models */,
+				4F3B6A9AB829C96D5756480B /* Overlay */,
+				176E5F2740EBB77BC14A9654 /* Services */,
+				79906AD5DC85039733EBF7DB /* Utilities */,
+				29A712F9FA9A6331B5E73EF6 /* Views */,
+			);
+			path = CalendarPlane;
+			sourceTree = "<group>";
+		};
+		E2AA1A9E39E90E3CA8CB30DE /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B8E3360345D81270337E3468 /* CalendarEvent.swift */,
+				CA0AF8A8035E69CB6AEBAD21 /* ReminderRecord.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		27A50BC304F8925B0FE35E4B /* CalendarPlaneTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9341A66F5B844245B943419E /* Build configuration list for PBXNativeTarget "CalendarPlaneTests" */;
+			buildPhases = (
+				A49105269E997F62B3E710D1 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F621F2262259B4F0ADC957CF /* PBXTargetDependency */,
+			);
+			name = CalendarPlaneTests;
+			packageProductDependencies = (
+			);
+			productName = CalendarPlaneTests;
+			productReference = E93053AE7447D09C459224D2 /* CalendarPlaneTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		8B9B45DC7E96ACD9DE127BDE /* CalendarPlane */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0217AECF48DF3BDB8C523F64 /* Build configuration list for PBXNativeTarget "CalendarPlane" */;
+			buildPhases = (
+				19EDCB085DA8E8E082FFE539 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CalendarPlane;
+			packageProductDependencies = (
+			);
+			productName = CalendarPlane;
+			productReference = 9CAA8C8BB0FBDF35AB447F04 /* CalendarPlane.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5597076E92FF747A654BDC27 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 92C1C4E3C8F908029C088D09 /* Build configuration list for PBXProject "CalendarPlane" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 67053B469B8F78F82782F150;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6DF98CDDCF1CBC2B08ADCBD3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8B9B45DC7E96ACD9DE127BDE /* CalendarPlane */,
+				27A50BC304F8925B0FE35E4B /* CalendarPlaneTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		19EDCB085DA8E8E082FFE539 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B9D2E0E7C85A98B6FC3CC590 /* AppState.swift in Sources */,
+				CCB6252E49C55E297B7FCEB0 /* AuthManager.swift in Sources */,
+				2D97C148A59A6355D7D986C3 /* CalendarEvent.swift in Sources */,
+				33C460F0E0769075088E82BF /* CalendarPlaneApp.swift in Sources */,
+				C9AAA073684C5E0B248A86CF /* Config.swift in Sources */,
+				39ECDB1E15D9A208899B5653 /* EventFormatter.swift in Sources */,
+				167B4363CADF4DA7C543F4EF /* GoogleCalendarService.swift in Sources */,
+				B3F2CECAE061DC56A42C8D8E /* KeychainService.swift in Sources */,
+				BBF705FCFDE99EF4702B84D3 /* MenuBarView.swift in Sources */,
+				29D5A9B7A0627746E81884E6 /* NotificationService.swift in Sources */,
+				D5A33470B68FF0B06939CFD3 /* OverlayWindowController.swift in Sources */,
+				5536FA846988BF1E5240796E /* PlaneOverlayView.swift in Sources */,
+				B94F04C7CC8D0984D682FA8A /* ReminderCalculator.swift in Sources */,
+				734EAB4BFBE5322133828728 /* ReminderRecord.swift in Sources */,
+				69E018FCF221A0D85CC479BB /* ReminderScheduler.swift in Sources */,
+				CD0CBEBBC1AE0C45D930B669 /* SyncCoordinator.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A49105269E997F62B3E710D1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				876C197732C390A8A2FA0829 /* EventFormatterTests.swift in Sources */,
+				8ACEDC7B40A7AA1D713B46A8 /* ReminderCalculatorTests.swift in Sources */,
+				83E4EBB3C59EEA149F000010 /* ReminderSchedulerTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F621F2262259B4F0ADC957CF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8B9B45DC7E96ACD9DE127BDE /* CalendarPlane */;
+			targetProxy = AB2F139FF9B954B48E346955 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		06735844F2A4017F89B41559 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.calendarplane.CalendarPlaneTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CalendarPlane.app/Contents/MacOS/CalendarPlane";
+			};
+			name = Debug;
+		};
+		115E8E9009B89B34B095E8F7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = CalendarPlane/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.calendarplane.app;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		1A0CD015741C55506112325F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.calendarplane.CalendarPlaneTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CalendarPlane.app/Contents/MacOS/CalendarPlane";
+			};
+			name = Release;
+		};
+		3FE56BED43F649D8AC6C079A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = CalendarPlane/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.calendarplane.app;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		4B40894009391FD74009385C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		AD267651930F3D057A7EF2B4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0217AECF48DF3BDB8C523F64 /* Build configuration list for PBXNativeTarget "CalendarPlane" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				115E8E9009B89B34B095E8F7 /* Debug */,
+				3FE56BED43F649D8AC6C079A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		92C1C4E3C8F908029C088D09 /* Build configuration list for PBXProject "CalendarPlane" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AD267651930F3D057A7EF2B4 /* Debug */,
+				4B40894009391FD74009385C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9341A66F5B844245B943419E /* Build configuration list for PBXNativeTarget "CalendarPlaneTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				06735844F2A4017F89B41559 /* Debug */,
+				1A0CD015741C55506112325F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5597076E92FF747A654BDC27 /* Project object */;
+}
